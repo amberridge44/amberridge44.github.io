@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天行影院_私人影院体验指南_天行影院会员与影厅推荐</title>
+<meta name="description" content="天行影院官方网站，提供IMAX激光影厅、杜比全景声、VIP私享包间与会员权益介绍，了解天行影院排片、影厅配置与观影体验指南。">
+<meta name="keywords" content="天行影院,私人影院,影厅,IMAX,杜比全景声,会员权益">
+<meta name="theme-color" content="#12303f">
+<link rel="canonical" href="https://www.tianxingcinema.example/">
+<meta property="og:title" content="天行影院_私人影院体验指南_天行影院会员与影厅推荐">
+<meta property="og:description" content="天行影院官方网站，提供IMAX激光影厅、杜比全景声、VIP私享包间与会员权益介绍。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#12303f;
+  --brand-2:#1f6f8b;
+  --accent:#e0a341;
+  --accent-soft:#f6e3c0;
+  --ink:#16232b;
+  --muted:#5b6b76;
+  --line:#d7e0e6;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,48,63,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* skip link */
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#12303f;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(18,48,63,.94);
+  backdrop-filter:blur(8px);
+  color:#eaf2f6;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{
+  font-weight:800;font-size:clamp(1.15rem,1rem + .6vw,1.5rem);
+  letter-spacing:.06em;color:#fff;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,163,65,.22)}
+nav.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{color:#cfe0e8;font-size:.95rem;padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main-nav a:hover,nav.main-nav a:focus{color:#fff;border-color:var(--accent);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:999px;padding:.55rem 1.15rem;
+  font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;
+  transition:transform .18s,background .2s,color .2s,border-color .2s;
+  text-decoration:none;
+}
+.btn:hover{transform:translateY(-1px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#132a36}
+.btn-primary:hover{background:#efb453}
+.btn-ghost{background:transparent;color:#d9e7ee;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.btn-outline{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f4fbfd}
+.hamburger{display:none;background:transparent;border:1px solid rgba(255,255,255,.35);border-radius:10px;color:#fff;padding:.4rem .6rem;font-size:1.05rem;cursor:pointer}
+
+/* hero */
+.hero{
+  position:relative;color:#eef5f9;overflow:hidden;
+  background:
+    linear-gradient(100deg,rgba(10,28,38,.93) 0%,rgba(18,48,63,.86) 45%,rgba(31,111,139,.62) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,5vw,4.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent-soft);border:1px solid rgba(246,227,192,.4);border-radius:999px;
+  padding:.28rem .9rem;margin-bottom:1rem;background:rgba(224,163,65,.12);
+}
+h1{font-size:clamp(1.85rem,1.6rem + 2.4vw,3rem);line-height:1.25;margin:.2rem 0 1rem;font-weight:800;letter-spacing:.01em;color:#fff}
+.hero p{color:#cfe0e8;max-width:46ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem;list-style:none;padding:0}
+.hero-stats li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.85rem .9rem}
+.hero-stats b{display:block;font-size:1.2rem;color:var(--accent-soft)}
+.hero-stats span{font-size:.8rem;color:#bcd2de}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.86rem;color:#c7dbe6;margin-top:.7rem}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+h2{font-size:clamp(1.4rem,1.2rem + 1.2vw,2rem);line-height:1.3;margin:0 0 .6rem;color:var(--brand);font-weight:800}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand);font-weight:700}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2dd}
+.card img{aspect-ratio:16/9;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{color:var(--muted);font-size:.92rem;margin:0}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.05em;
+  color:var(--brand-2);background:#e7f2f6;border-radius:6px;padding:.15rem .55rem;align-self:flex-start;
+}
+.card-foot{margin-top:auto;padding-top:.7rem;display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}
+
+/* hall list */
+.hall-card img{aspect-ratio:4/3}
+.spec-list{list-style:none;padding:0;margin:.3rem 0 .8rem;font-size:.88rem;color:var(--muted)}
+.spec-list li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:.25rem 0}
+.spec-list li:last-child{border-bottom:0}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem 1rem;font:inherit;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font:inherit;font-size:.9rem;
+  min-width:min(260px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.15)}
+.empty-tip{display:none;background:#fff5e2;border:1px dashed var(--accent);color:#8a5a12;border-radius:10px;padding:.8rem 1rem;font-size:.9rem}
+.empty-tip.show{display:block}
+
+/* membership */
+.member-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:stretch}
+.tier{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:.6rem}
+.tier.featured{background:linear-gradient(160deg,#12303f,#1f6f8b);color:#eaf2f6;border-color:transparent}
+.tier.featured h3,.tier.featured .price{color:#fff}
+.tier.featured .tag{background:rgba(255,255,255,.16);color:var(--accent-soft)}
+.price{font-size:1.7rem;font-weight:800;color:var(--brand)}
+.price small{font-size:.8rem;font-weight:500;color:var(--muted)}
+.tier.featured .price small{color:#bcd2de}
+.tier ul{padding-left:1.1rem;margin:.2rem 0 1rem;font-size:.9rem;color:inherit}
+.tier.featured ul{color:#cfe0e8}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  color:var(--brand);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8fa}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;transition:transform .25s}
+.faq-item[open] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.93rem}
+.faq-item .faq-a{display:none}
+.faq-item.open .faq-a{display:block}
+
+/* stats band */
+.band{background:var(--brand);color:#e6f0f5;border-radius:var(--radius);padding:clamp(1.6rem,3vw,2.6rem)}
+.band .grid{gap:1.2rem}
+.band figure{margin:0;text-align:center}
+.band b{display:block;font-size:clamp(1.5rem,1.2rem + 1.6vw,2.2rem);color:var(--accent-soft)}
+.band figcaption{font-size:.86rem;color:#b9d0db}
+
+/* news */
+.news-item{display:grid;grid-template-columns:120px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;align-items:start;transition:border-color .2s,box-shadow .2s}
+.news-item:hover{border-color:#b9d2dd;box-shadow:var(--shadow)}
+.news-date{background:#eef5f8;border-radius:9px;text-align:center;padding:.5rem;color:var(--brand);font-weight:700;font-size:.85rem;line-height:1.35}
+.news-date b{display:block;font-size:1.25rem}
+
+/* actions row */
+.act-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1rem;
+  font:inherit;font-size:.88rem;cursor:pointer;color:var(--muted);display:inline-flex;gap:.45rem;align-items:center;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-1px)}
+.act[data-on="true"]{background:#e7f2f6;border-color:var(--brand-2);color:var(--brand)}
+
+/* footer */
+footer.site{background:#0d2530;color:#a9c2ce;padding:3rem 0 1.6rem;margin-top:1rem}
+footer.site .grid{gap:2rem}
+footer.site h3{color:#fff;font-size:1rem}
+footer.site a{color:#b9d0db}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:.6rem 0 0;font-size:.9rem;display:flex;flex-direction:column;gap:.35rem}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#12303f;color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);z-index:80;opacity:0;transition:transform .3s,opacity .3s;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,26,34,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.93rem;margin:.4rem 0}
+.modal-close{float:right;border:0;background:#eef5f8;color:var(--brand);border-radius:50%;width:2rem;height:2rem;cursor:pointer;font-size:1rem}
+.modal form{display:flex;flex-direction:column;gap:.7rem;margin-top:.8rem}
+.modal input,.modal textarea{border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem}
+.modal textarea{min-height:90px;resize:vertical}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:70;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* media queries */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .member-wrap{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .hamburger{display:inline-flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#12303f;
+    border-top:1px solid rgba(255,255,255,.1);
+    display:none;padding:.8rem 1rem 1.2rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid rgba(255,255,255,.09)}
+  .nav-actions .btn-ghost{display:none}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .news-item{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;flex:1}
+  .copy{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"天行影院",
+  "alternateName":"Tianxing Cinema",
+  "url":"https://www.tianxingcinema.example/",
+  "description":"天行影院是一家提供IMAX激光影厅、杜比全景声影厅与VIP私享包间的连锁影院品牌，致力于打造沉浸式观影体验。",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"星海大道128号天行中心5层",
+    "addressLocality":"上海市",
+    "addressCountry":"CN"
+  },
+  "telephone":"400-820-6688",
+  "openingHours":"Mo-Su 09:00-02:00",
+  "priceRange":"¥¥",
+  "sameAs":["https://www.tianxingcinema.example/weibo","https://www.tianxingcinema.example/douyin"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="天行影院首页"><span class="dot" aria-hidden="true"></span>天行影院</a>
+    <nav class="main-nav" id="mainNav" aria-label="站点导航">
+      <ul>
+        <li><a href="#halls">影厅矩阵</a></li>
+        <li><a href="#schedule">近期排片</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#member">立即会员</a>
+      <a class="btn btn-primary" href="#halls">查看影厅</a>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Tianxing Cinema · Since 2014</span>
+        <h1>天行影院，把每一束光都调成电影的样子</h1>
+        <p>天行影院以 IMAX 激光放映、杜比全景声与私享包间为核心，重塑一站式观影场景。从通宵首映到亲子专场，天行影院用可控的光、声与座椅，把情绪交还给银幕。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#halls">探索影厅矩阵</a>
+          <a class="btn btn-outline" href="#member">看看会员权益</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>42 座</b><span>天行影院在营影厅</span></li>
+          <li><b>6 种</b><span>专业放映配置</span></li>
+          <li><b>1.5 万+</b><span>年放映场次</span></li>
+        </ul>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="天行影院IMAX激光影厅在映前的微光氛围与观众座椅排列" width="900" height="563" loading="lazy">
+        <figcaption>天行影院旗舰店 · IMAX 激光厅映前十五分钟，观众陆续入座。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>一家影院的三重坚持</h2>
+        <p>天行影院相信，观影不是"看一场电影"这么简单。银幕亮度、声道时延、座椅倾角与空气中流动的温度，都会悄悄写在观众的记忆里。我们把注意力放回这些细节，让每一次落座都值得。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="天行影院放映控制室里对放映机进行亮度校准的技术人员" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">放映标准</span>
+            <h3>亮度不妥协的银幕</h3>
+            <p>天行影院所有激光影厅每月进行一次银幕照度复检，主厅亮度保持在 14fL 以上，暗部与高光同时保留层次。放映员在每场开映前完成焦点与画面比例复核，避免"整场偏暗"的糟糕体验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="天行影院影厅顶部环绕扬声器与声学吸音板细节" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">声学设计</span>
+            <h3>听得见的空间感</h3>
+            <p>杜比全景声影厅共布置 64 个独立声道，天空声道与侧环绕之间的时延经过逐厅实测。天行影院的声学团队会依据座位区域调整增益，让最后一排观众也能听清对白的呼吸感与爆炸的方向感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="天行影院工作人员在观众入场前检查座椅与扶手杯架卫生" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">现场服务</span>
+            <h3>场间二十分钟的安静</h3>
+            <p>每场结束后的 20 分钟，天行影院完成座椅复位、地面清洁与空气循环换气。检票口设无接触闸机与人工通道并行，散场高峰时引导员会分区放行，把拥挤感降到你注意不到的程度。</p>
+          </div>
+        </article>
+      </div>
+      <div class="act-row" aria-label="互动操作">
+        <button class="act" type="button" id="likeBtn" data-on="false">👍 喜欢天行影院 <span id="likeCount">1286</span></button>
+        <button class="act" type="button" id="favBtn" data-on="false">★ 收藏本页</button>
+        <button class="act" type="button" id="copyBtn">🔗 复制链接</button>
+        <button class="act" type="button" id="shareBtn">📤 分享给影友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影厅矩阵 -->
+  <section id="halls" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>天行影院影厅矩阵</h2>
+        <p>不同影片适合不同影厅。我们用标签筛选帮你快速定位：想看清动作片的每一帧，选激光巨幕；想被声音包住，选全景声；想安静看完一部文艺片，选私享包间。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影厅筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部影厅</button>
+        <button class="chip" type="button" data-filter="imax" aria-pressed="false">激光巨幕</button>
+        <button class="chip" type="button" data-filter="dolby" aria-pressed="false">全景声</button>
+        <button class="chip" type="button" data-filter="vip" aria-pressed="false">私享包间</button>
+        <button class="chip" type="button" data-filter="family" aria-pressed="false">亲子厅</button>
+        <div class="search-box">
+          <input type="search" id="hallSearch" placeholder="搜索影厅配置或关键词" aria-label="搜索影厅">
+        </div>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有匹配到影厅，换个关键词试试，例如「激光」「杜比」「包间」。</div>
+
+      <div class="grid g3" id="hallGrid">
+        <article class="card hall-card" data-tags="imax">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="天行影院1号激光巨幕厅的宽幅银幕与阶梯座席" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <span class="tag">激光巨幕</span>
+            <h3>1 号激光巨幕厅</h3>
+            <p>银幕宽度 22 米，采用双机激光放映，应对高帧率动作大片。天行影院该厅主推科幻与超级英雄类型，映后留有两分钟彩蛋位。</p>
+            <ul class="spec-list">
+              <li><span>座位数</span><b>386 座</b></li>
+              <li><span>银幕</span><b>22m × 11.6m</b></li>
+              <li><span>放映</span><b>双机激光</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-tags="dolby">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="天行影院杜比全景声影厅的声音扩散与座席布局" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <span class="tag">全景声</span>
+            <h3>3 号杜比全景声厅</h3>
+            <p>64 声道环绕与天空声道组合，适合音乐电影、灾难片与动画长片。天行影院在此厅增设了低音减震层，长时间观影不闷耳。</p>
+            <ul class="spec-list">
+              <li><span>座位数</span><b>214 座</b></li>
+              <li><span>声道</span><b>64 声道</b></li>
+              <li><span>声学校准</span><b>每季复测</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-tags="vip">
+          <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=800&q=70" alt="天行影院VIP私享包间内的可调角度座椅与小桌台" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <span class="tag">私享包间</span>
+            <h3>VIP 私享包间 A</h3>
+            <p>12 至 16 座独立空间，可平躺座椅配独立耳机接口。天行影院包间支持指定影片点映，适合生日、纪念日与小型团队观影。</p>
+            <ul class="spec-list">
+              <li><span>座位数</span><b>12–16 座</b></li>
+              <li><span>座椅</span><b>电动可躺</b></li>
+              <li><span>服务</span><b>专属服务铃</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-tags="family">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="天行影院亲子厅内宽间距座席与儿童脚凳" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <span class="tag">亲子厅</span>
+            <h3>6 号亲子欢乐厅</h3>
+            <p>座距加宽至 1.15 米，配备儿童增高脚凳与可调亮度氛围灯。天行影院亲子厅在寒暑假组成"动画双片连映"，中途不散场。</p>
+            <ul class="spec-list">
+              <li><span>座位数</span><b>146 座</b></li>
+              <li><span>座距</span><b>1.15 米</b></li>
+              <li><span>贴心配置</span><b>儿童脚凳</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-tags="imax dolby">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="天行影院巨幕与全景声结合的旗舰厅全景视角" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <span class="tag">综合旗舰</span>
+            <h3>旗舰厅 · 巨幕+全景声</h3>
+            <p>天行影院旗舰店的核心场域，结合高增益银幕与隐藏式声道阵列。首映礼、主创见面会与主题展映多在此厅举行，空间可按活动调整。</p>
+            <ul class="spec-list">
+              <li><span>座位数</span><b>320 座</b></li>
+              <li><span>银幕</span><b>高增益镀膜</b></li>
+              <li><span>活动</span><b>首映/见面会</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-tags="vip family">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="天行影院家庭小包间内的柔和灯光与沙发座席" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家庭包间</span>
+            <h3>家庭小包间 B</h3>
+            <p>6 至 8 座的紧凑格局，配可变色氛围灯与快速点单入口。天行影院家庭包间按小时计费，适合傍晚场次与周末家庭观影。</p>
+            <ul class="spec-list">
+              <li><span>座位数</span><b>6–8 座</b></li>
+              <li><span>计费</span><b>按小时</b></li>
+              <li><span>适合</span><b>亲子/朋友小聚</b></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section id="data">
+    <div class="wrap">
+      <div class="band">
+        <div class="grid g4">
+          <figure><b>98.6%</b><figcaption>天行影院观众满意度调研得分</figcaption></figure>
+          <figure><b>≤ 2.5℃</b><figcaption>影厅温度波动控制区间</figcaption></figure>
+          <figure><b>64 声道</b><figcaption>全景声厅标配声道数量</figcaption></figure>
+          <figure><b>4 万+</b><figcaption>年度会员活跃人次</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 排片 -->
+  <section id="schedule" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>天行影院近期排片精选</h2>
+        <p>以下场次以旗舰店为例，其他城市门店略有差异。天行影院会在每周三晚间统一更新次周排片，会员可在开售前 30 分钟优先选座。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="天行影院激光巨幕厅正在放映科幻题材影片的画面对比" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">科幻 / 激光巨幕</span>
+            <h3>深空航道</h3>
+            <p>双机激光呈现星际尘埃的层次，2.39:1 画幅在 22 米银幕上不易察觉黑边。天行影院建议选择 7 排至 11 排中区，仰角约 8°，长时间观影颈部更放松。</p>
+            <div class="card-foot"><span class="tag">19:40</span><span class="tag">1 号厅</span><span class="tag">IMAX 制式</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="天行影院全景声厅放映音乐主题影片时的银幕光影" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">音乐 / 全景声</span>
+            <h3>晚风与长号</h3>
+            <p>整部影片以现场收音为主，三号厅的全景声能还原演奏厅上方声音的自然衰减。天行影院该场次在片尾设有原声加映，字幕结束后请稍作停留。</p>
+            <div class="card-foot"><span class="tag">20:15</span><span class="tag">3 号厅</span><span class="tag">原声场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="天行影院VIP包间内观众在温暖灯光下观看文艺片" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">文艺 / 私享包间</span>
+            <h3>老城的第二场雨</h3>
+            <p>包间模式支持暂停与中途续看，适合节奏舒缓的文艺片。天行影院为会员提供一次免费加座调整，无需在开场后摸着黑换位置。</p>
+            <div class="card-foot"><span class="tag">18:30</span><span class="tag">VIP-A</span><span class="tag">可点映</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="天行影院亲子厅放映动画长片时的明快色彩" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">动画 / 亲子厅</span>
+            <h3>云鲸与萤火</h3>
+            <p>片长 92 分钟，中间设有十分钟休息提示但不熄灯。天行影院亲子厅降低音量峰值 3dB，儿童脚凳与增高坐垫可在入场时免费领取。</p>
+            <div class="card-foot"><span class="tag">14:20</span><span class="tag">6 号厅</span><span class="tag">家庭友好</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员 -->
+  <section id="member">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>天行影院会员权益</h2>
+        <p>会员不是简单的折扣卡。天行影院把权益设计在"高频且真正省钱"的环节：选座、餐饮、包间时长与专属场次。</p>
+      </div>
+      <div class="member-wrap">
+        <div class="tier">
+          <span class="tag">轻量入门</span>
+          <h3>天行会员 · 银卡</h3>
+          <div class="price">年费 ¥198 <small>/ 12 个月</small></div>
+          <ul>
+            <li>全部影厅购票 8.8 折，每月 2 次免费升座</li>
+            <li>开售前 30 分钟优先选座权</li>
+            <li>卖品区单笔满 39 元减免 8 元</li>
+            <li>生日当月赠送一张 2D 兑换券</li>
+          </ul>
+          <a class="btn btn-outline" href="#faq">了解开通方式</a>
+        </div>
+        <div class="tier featured">
+          <span class="tag">影迷首选</span>
+          <h3>天行会员 · 黑金卡</h3>
+          <div class="price">年费 ¥398 <small>/ 12 个月</small></div>
+          <ul>
+            <li>购票 7.5 折，私享包间按 90 分钟计费</li>
+            <li>每月 1 次全景声厅专属场次预留席位</li>
+            <li>卖品区 9 折，可预约送至座位</li>
+            <li>免押金借用 3D 眼镜与毛毯</li>
+            <li>首映礼与主创见面会抽签参与资格</li>
+          </ul>
+          <a class="btn btn-primary" href="#news" id="joinBtn">填写入会意向</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>第一次来天行影院？这份指南足够用</h2>
+        <p>把入场前后的常见细节讲清楚，省下你在现场四处询问的时间。以下内容适用于天行影院各门店的通用流程。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1568876694728-451bbf694b83?auto=format&fit=crop&w=800&q=70" alt="天行影院入口处的自助取票机与电子检票闸机" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">入场流程</span>
+            <h3>取票与检票</h3>
+            <p>凭小程序二维码在自助机取纸质票，或直接扫码入场。天行影院在开场前 20 分钟开放检票，影厅门牌与座位图贴在走廊侧墙，编号自银幕方向由小到大递增。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=800&q=70" alt="天行影院卖品区的爆米花桶与冷饮杯展示" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">卖品建议</span>
+            <h3>吃什么不妨碍声音</h3>
+            <p>天行影院推荐玉米粒爆米花与瓶装水，避免热食气味影响邻座。全景声厅对咀嚼声较敏感，建议在音量舒缓的片段再开袋，包装纸可交由服务台回收。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="天行影院影厅过道的地脚灯与无障碍坡道" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">无障碍服务</span>
+            <h3>无障碍与陪同席位</h3>
+            <p>每厅保留可移动轮椅位，陪同者座位与轮椅位相邻。天行影院在包间提供低频震动座椅耳麦，听力敏感或需要字幕辅助的观众可在服务台免费借用。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="天行影院停车场夜间入口指示牌与步行路线" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">到达方式</span>
+            <h3>交通与停车</h3>
+            <p>旗舰店位于星海大道与天行路交叉口，地铁 4 号线出口步行约 6 分钟。天行影院观众凭当日票根可在合作停车场享 3 小时优惠，散场后请在服务台盖章。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌动态 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>天行影院品牌动态</h2>
+        <p>影厅升级、主题展映与城市活动的最新消息，都会在这里同步更新。</p>
+      </div>
+      <div class="grid" style="gap:.9rem">
+        <article class="news-item">
+          <div class="news-date"><b>28</b>2026-11</div>
+          <div>
+            <h3>天行影院完成 12 个影厅的声场二次校准</h3>
+            <p>本轮校准覆盖全景声厅与旗舰厅，重点修正低音区的相位偏差。天行影院声学团队的实测显示，观众席两侧的声压差从 4.2dB 收窄至 2.1dB，边缘座位的听感更接近中区。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>15</b>2026-11</div>
+          <div>
+            <h3>周末主题展映：城市夜色与长镜头</h3>
+            <p>天行影院将在旗舰厅连续两晚放映四部长镜头作品，每场映前配有五分钟导赏。持黑金卡会员可提前一周预约，普通会员开售时间为展映前三天。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>02</b>2026-11</div>
+          <div>
+            <h3>私享包间新增按小时计费选项</h3>
+            <p>回应观众对短时聚会的需求，天行影院包间推出 90 分钟档位，包含一次加座调整与双人饮品。超过 15 分钟按半小时续计，费用在入场前由系统生成确认。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>20</b>2026-10</div>
+          <div>
+            <h3>天行影院发起"安静观影倡议"</h3>
+            <p>在全部影厅推行开场前三分钟手机静音提醒，并试点"不亮屏区"座位。参与观众可在购票时勾选标记，系统会优先分配中后区靠近过道的座位。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于天行影院的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可在页面底部留下你的联系方式，我们会通过邮件回复。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天行影院的会员卡可以跨门店使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。天行影院会员权益在全国直营门店通用，折扣与优先选座在全国系统内一致。联营门店的部分卖品优惠可能与直营门店不同，购票前页面会明确标注适用范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">包间可以自带食物和饮料吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">天行影院包间允许携带包装完整的零食与非酒精饮品，热汤、气味强烈的食物以及含玻璃器皿的商品谢绝带入。自带饮品不影响包间清洁费，但请在离场时带走垃圾。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影片放映中出现画面问题怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">请按下座椅扶手上的服务铃，或到影厅门口示意。天行影院的放映员会在五分钟内确认问题类型；若停映超过十分钟，可凭票根在服务台选择换场或全额退款。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童可以进入所有影厅吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">按影片分级执行。天行影院对不适合低龄观众的场次会在购票页提示，亲子厅与包间可为儿童提供增高坐垫。身高 1.2 米以下儿童在成人陪同下方可入场，部分厅需按座位购票。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何预约主创见面会或主题展映？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">天行影院在活动上线后优先向黑金卡会员开放预约，名额以抽签与先到先得结合的方式分配。预约成功后，可在小程序"我的活动"里查看入场凭证，取消需在开场前 24 小时操作。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="grid g3">
+      <div>
+        <h3>天行影院</h3>
+        <p style="font-size:.9rem">天行影院以可控的光、声与座椅构建沉浸式观影空间，覆盖激光巨幕、全景声、私享包间与亲子厅，服务城市影迷的日常观影与特别时刻。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#halls">影厅矩阵</a></li>
+          <li><a href="#schedule">近期排片</a></li>
+          <li><a href="#member">会员权益</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>服务热线：400-820-6688</li>
+          <li>营业时间：09:00–02:00</li>
+          <li><a href="#" id="reportLink">我要反馈问题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 天行影院 Tianxing Cinema. 保留所有权利。</span>
+      <span>本页关键词：天行影院 · 影厅 · 会员权益 · 观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">填写入会意向</h3>
+    <p>留下联系方式，天行影院会员顾问会在一个工作日内回复你，内容包括年费档位、开卡时间与首次选座建议。</p>
+    <form id="joinForm">
+      <input type="text" name="name" placeholder="你的称呼" required aria-label="你的称呼">
+      <input type="email" name="email" placeholder="邮箱地址" required aria-label="邮箱地址">
+      <select name="tier" aria-label="意向档位" style="border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem">
+        <option value="silver">天行会员 · 银卡</option>
+        <option value="blackgold">天行会员 · 黑金卡</option>
+      </select>
+      <textarea name="note" placeholder="想了解的权益或到场时间（选填）" aria-label="补充说明"></textarea>
+      <button class="btn btn-primary" type="submit">提交意向</button>
+    </form>
+  </div>
+</div>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var $ = function(s,ctx){ return (ctx||document).querySelector(s); };
+  var $$ = function(s,ctx){ return Array.prototype.slice.call((ctx||document).querySelectorAll(s)); };
+
+  /* 移动端导航折叠 */
+  var ham = $('#hamburger'), nav = $('#mainNav');
+  ham.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    ham.setAttribute('aria-expanded', open ? 'true' : 'false');
+    ham.textContent = open ? '✕' : '☰';
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      ham.setAttribute('aria-expanded','false');
+      ham.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = $('#likeBtn'), likeCount = $('#likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('data-on') === 'true';
+    likeBtn.setAttribute('data-on', on ? 'false' : 'true');
+    var n = parseInt(likeCount.textContent, 10) + (on ? -1 : 1);
+    likeCount.textContent = n;
+    showToast(on ? '已取消点赞' : '感谢你的喜欢，天行影院收到啦');
+  });
+
+  /* 收藏 */
+  var favBtn = $('#favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('data-on') === 'true';
+    favBtn.setAttribute('data-on', on ? 'false' : 'true');
+    favBtn.textContent = on ? '★ 收藏本页' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已收藏本页，可在浏览器书签中找到');
+  });
+
+  /* 复制链接 */
+  $('#copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给影友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  $('#shareBtn').addEventListener('click', function(){
+    if (navigator.share) {
+      navigator.share({ title: '天行影院', text: '天行影院的影厅矩阵与会员权益介绍', url: window.location.href })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('复制页面链接后即可粘贴分享给影友');
+    }
+  });
+
+  /* 影厅筛选 + 搜索 */
+  var chips = $$('.chip[data-filter]');
+  var halls = $$('#hallGrid .hall-card');
+  var search = $('#hallSearch');
+  var emptyTip = $('#emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var shown = 0;
+    halls.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + tags;
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var ok = okTag && okKw;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  $$('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = $('#modalMask'), modalTitle = $('#modalTitle'), modalClose = $('#modalClose');
+  function openModal(title){
+    modalTitle.textContent = title;
+    mask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if (e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  $('#joinBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('填写入会意向');
+  });
+  $('#reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('问题反馈');
+  });
+  $('#joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('已收到你的入会意向，天行影院将尽快联系你');
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+      </html>

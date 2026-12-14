@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天哥影视_影视解说推荐_电影电视剧资源资讯</title>
+<meta name="description" content="天哥影视专注影视解说与佳片推荐，提供电影、电视剧、纪录片深度解析、观影指南与热门榜单，带你快速看懂好片，发现值得一看的影视内容。">
+<meta name="keywords" content="天哥影视,影视解说,电影推荐,电视剧,观影指南">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231b2647'/%3E%3Cpath d='M38 30l32 20-32 20z' fill='%23f2b134'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1b2647;
+  --brand-2:#2c3f73;
+  --accent:#f2b134;
+  --accent-soft:#fce3ac;
+  --ink:#1c2233;
+  --ink-2:#48526b;
+  --line:#e2e6f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#1f9d73;
+  --danger:#d9485f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,38,71,.08);
+  --shadow-hover:0 16px 40px rgba(27,38,71,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;font-weight:700;
+  color:var(--brand-2);background:var(--accent-soft);padding:.28rem .8rem;border-radius:99px;
+  margin-bottom:.9rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.5rem,3.4vw,2.15rem);color:var(--brand)}
+.section-head p{color:var(--ink-2);font-size:1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.7rem 1.35rem;border-radius:99px;font-weight:600;font-size:.95rem;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--accent);color:#33260a;box-shadow:0 6px 18px rgba(242,177,52,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(242,177,52,.5)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-line{border:1.5px solid var(--line);color:var(--brand);background:#fff}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(27,38,71,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;gap:1.2rem;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;
+  color:#fff;letter-spacing:.02em;flex-shrink:0;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#e08d1c);
+  display:grid;place-items:center;color:#2a1f04;font-size:.95rem;font-weight:900;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;align-items:center}
+.nav-links a{
+  color:rgba(255,255,255,.82);padding:.5rem .8rem;border-radius:10px;font-size:.93rem;
+  transition:background .2s,color .2s;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.nav-cta{margin-left:.6rem}
+.menu-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  background:rgba(255,255,255,.12);color:#fff;font-size:1.25rem;line-height:1;
+  align-items:center;justify-content:center;
+}
+@media (max-width:900px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:66px;flex-direction:column;align-items:stretch;
+    background:var(--brand);padding:.6rem 4vw 1.1rem;gap:.15rem;
+    box-shadow:0 18px 30px rgba(0,0,0,.25);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem .6rem;border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-cta{margin:.5rem 0 0}
+  .menu-toggle{display:flex}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 0%,rgba(242,177,52,.28),transparent 62%),
+    radial-gradient(700px 420px at 8% 100%,rgba(76,120,224,.42),transparent 60%),
+    linear-gradient(140deg,#141c37 0%,#1b2647 45%,#2c3f73 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);padding:clamp(3rem,7vw,5.2rem) 0}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.05rem);letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{color:rgba(255,255,255,.82);font-size:clamp(1rem,1.6vw,1.1rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-facts div{min-width:96px}
+.hero-facts strong{display:block;font-size:1.55rem;color:var(--accent);line-height:1.2}
+.hero-facts span{font-size:.85rem;color:rgba(255,255,255,.72)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:1.4rem;backdrop-filter:blur(6px);align-self:center;
+}
+.hero-card h2{font-size:1.05rem;color:var(--accent);margin-bottom:.9rem}
+.hero-card ul{list-style:none;padding:0;margin:0}
+.hero-card li{display:flex;gap:.75rem;padding:.62rem 0;border-bottom:1px dashed rgba(255,255,255,.16);font-size:.93rem;color:rgba(255,255,255,.88)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card .dot{flex-shrink:0;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.62rem}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-card{order:-1}
+  .hero-facts{gap:1.1rem 1.6rem}
+}
+
+/* search + filter */
+.finder{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem;margin-top:-2.2rem;position:relative;z-index:5}
+.finder-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.finder input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.78rem 1rem;border:1.5px solid var(--line);
+  border-radius:12px;font-size:.95rem;color:var(--ink);background:var(--bg);
+  transition:border-color .2s,box-shadow .2s;
+}
+.finder input[type=search]:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(44,63,115,.12);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;padding:.4rem .95rem;border-radius:99px;
+  font-size:.86rem;color:var(--ink-2);transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.85rem;color:var(--ink-2);margin:.75rem 0 0}
+.empty{
+  display:none;text-align:center;color:var(--ink-2);padding:2rem 1rem;
+  border:1.5px dashed var(--line);border-radius:12px;margin-top:1rem;font-size:.95rem;
+}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1000px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d3ea}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#243055}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(27,38,71,.9);color:var(--accent);
+  font-size:.74rem;font-weight:700;padding:.24rem .7rem;border-radius:99px;letter-spacing:.03em;
+}
+.card-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.1rem;color:var(--brand);margin-bottom:.5rem}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin-bottom:1rem}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#8590a8;margin-top:auto}
+.card-meta .sep{width:4px;height:4px;border-radius:50%;background:#c6cddd}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.7rem 1.25rem;border-top:1px solid var(--line);background:#fbfcff;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--ink-2);
+  padding:.28rem .55rem;border-radius:8px;transition:background .18s,color .18s;
+}
+.act:hover{background:#eef2fb;color:var(--brand-2)}
+.act.on{color:var(--danger);font-weight:600}
+.act.saved{color:var(--ok);font-weight:600}
+.act .ico{font-size:.95rem;line-height:1}
+
+/* feature strip */
+.strip{background:linear-gradient(120deg,#1b2647,#2c3f73);color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.strip div h3{font-size:1rem;color:var(--accent);margin-bottom:.35rem}
+.strip div p{font-size:.88rem;color:rgba(255,255,255,.78);margin:0}
+@media (max-width:820px){.strip{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:460px){.strip{grid-template-columns:1fr}}
+
+/* article list */
+.topic-list{display:flex;flex-direction:column;gap:1rem}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.topic:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.topic-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.7rem;margin-bottom:.4rem}
+.topic-head h3{font-size:1.08rem;color:var(--brand);margin:0}
+.tag{font-size:.74rem;background:var(--accent-soft);color:#6a4a06;padding:.14rem .6rem;border-radius:99px;font-weight:700}
+.topic p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+@media (max-width:880px){.about-grid{grid-template-columns:1fr}}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-quote{
+  border-left:4px solid var(--accent);padding:.4rem 0 .4rem 1rem;color:var(--brand-2);
+  font-weight:600;margin:1.2rem 0;
+}
+.values{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.85rem}
+.values li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.values .num{
+  flex-shrink:0;width:26px;height:26px;border-radius:8px;background:var(--brand);color:var(--accent);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand);
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .mark{color:var(--accent);font-size:1.2rem;transition:transform .25s;font-weight:800}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a div{padding:0 1.2rem 1.15rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(130deg,#243055,#1b2647 60%,#334b86);color:#fff;border-radius:20px;
+  padding:clamp(2rem,5vw,3.2rem);text-align:center;
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.6rem}
+.cta p{color:rgba(255,255,255,.8);max-width:44em;margin:0 auto 1.5rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+
+/* footer */
+.site-footer{background:#141c37;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:880px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.5rem;font-size:.88rem}
+.site-footer a:hover{color:var(--accent)}
+.foot-brand .logo{margin-bottom:.9rem}
+.foot-brand p{font-size:.88rem;max-width:30em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#141c37;color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,21,38,.62);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .close{float:right;font-size:1.3rem;color:#8b93a8;line-height:1}
+.modal textarea{
+  width:100%;min-height:90px;border:1.5px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);
+}
+.modal textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(44,63,115,.12)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:var(--accent);font-size:1.15rem;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(27,38,71,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="天哥影视首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      <span>天哥影视</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#picks">精选推荐</a>
+      <a href="#columns">解说专栏</a>
+      <a href="#about">关于天哥</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join" class="btn btn-primary nav-cta">加入影迷圈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">影视解说 · 佳片推荐</span>
+        <h1>天哥影视：把每一部好片，<em>讲到你想立刻去看</em></h1>
+        <p class="hero-lead">天哥影视是一档专注影视解读与佳片推荐的内容栏目。从院线新片到高分剧集，从经典重映到冷门纪录片，我们用清晰的结构、克制的观点与真诚的推荐，帮你在海量片单中快速找到值得花两小时的那一部。</p>
+        <div class="hero-actions">
+          <a href="#picks" class="btn btn-primary">浏览本期精选</a>
+          <a href="#columns" class="btn btn-ghost">查看解说专栏</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>860+</strong><span>已解读作品</span></div>
+          <div><strong>12年</strong><span>观影与解说积累</span></div>
+          <div><strong>46万</strong><span>影迷同行</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周更新速览">
+        <h2>本周更新速览</h2>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span><span>院线新片《长夜将明》三分钟看懂叙事结构</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>高分剧集《雾港档案》第一季线索梳理</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>经典重温：一部被低估十年的家庭电影</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>纪录片专题：城市与人的十二种关系</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="finder" role="search">
+      <div class="finder-row">
+        <label for="searchInput" style="font-weight:600;color:var(--brand);font-size:.92rem">片单搜索</label>
+        <input type="search" id="searchInput" placeholder="输入片名、类型或关键词，如：悬疑、家庭、纪录片" aria-label="搜索影视推荐">
+        <button class="btn btn-line" id="resetFilter" type="button">重置筛选</button>
+      </div>
+      <div class="chips" id="chips" aria-label="类型标签筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="剧情" type="button">剧情</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="剧集" type="button">剧集</button>
+        <button class="chip" data-cat="纪录片" type="button">纪录片</button>
+        <button class="chip" data-cat="经典" type="button">经典</button>
+      </div>
+      <p class="hint" id="searchHint">共收录 6 部精选作品，点击标签或输入关键词即可筛选。</p>
+      <div class="empty" id="emptyState">没有匹配的作品，换个关键词试试，或点击「重置筛选」查看全部片单。</div>
+    </div>
+  </div>
+
+  <section class="section" id="picks">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">本期精选</span>
+        <h2>天哥影视本周片单：六部值得留出时间的作品</h2>
+        <p>片单每周更新一次，标准只有三条：故事讲得清楚、人物立得住、看完之后还愿意再想一会儿。以下推荐均来自天哥影视的完整解说与评分笔记。</p>
+      </div>
+
+      <div class="grid grid-3" id="pickGrid">
+
+        <article class="card reveal" data-cat="剧情" data-keywords="长夜将明 剧情 院线 家庭 小城">
+          <div class="card-media">
+            <span class="badge">院线新片</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="天哥影视解读院线剧情片《长夜将明》的影院放映画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《长夜将明》</h3>
+            <p>一座小城的普通家庭，在长达七年的等待里慢慢改变。天哥影视把它称作「一部关于耐心的电影」，全片没有激烈的冲突，却每一步都踩在情绪上。</p>
+            <div class="card-meta"><span>剧情</span><span class="sep"></span><span>128 分钟</span><span class="sep"></span><span>天哥评分 8.6</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="like-num">128</span></button>
+            <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span>收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="悬疑" data-keywords="雾港档案 悬疑 剧集 推理 线索">
+          <div class="card-media">
+            <span class="badge">高分剧集</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="天哥影视梳理悬疑剧集《雾港档案》的港口夜戏与线索场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《雾港档案》第一季</h3>
+            <p>十二集讲完一桩跨越十年的旧案。天哥影视逐集拆解时间线与人物动机，特别适合边看边对照，把每一次「回头看」的伏笔都接住。</p>
+            <div class="card-meta"><span>悬疑</span><span class="sep"></span><span>12 集</span><span class="sep"></span><span>天哥评分 9.0</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="like-num">213</span></button>
+            <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span>收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="纪录片" data-keywords="城市与人的十二种关系 纪录片 城市 人文">
+          <div class="card-media">
+            <span class="badge">纪录片</span>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="天哥影视推荐纪录片《城市与人的十二种关系》中的城市街景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《城市与人的十二种关系》</h3>
+            <p>十二个城市、十二段普通人的日常。天哥影视认为这部纪录片最动人的地方在于，它不急着下结论，只是安静地把生活摆在你面前。</p>
+            <div class="card-meta"><span>纪录片</span><span class="sep"></span><span>12 集</span><span class="sep"></span><span>天哥评分 8.8</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="like-num">96</span></button>
+            <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span>收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="经典" data-keywords="晚风来信 经典 文艺 重映 旧片">
+          <div class="card-media">
+            <span class="badge">经典重映</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="天哥影视重温经典文艺片《晚风来信》的电影放映厅画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《晚风来信》</h3>
+            <p>上映当年票房平平，十年后被反复提起。天哥影视用一期长视频讲清楚：为什么这部关于告别的电影，越长大越看得懂。</p>
+            <div class="card-meta"><span>经典</span><span class="sep"></span><span>104 分钟</span><span class="sep"></span><span>天哥评分 9.1</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="like-num">341</span></button>
+            <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span>收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="剧情" data-keywords="海边的旧车站 剧情 公路 亲情 旅行">
+          <div class="card-media">
+            <span class="badge">口碑佳作</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="天哥影视推荐公路剧情片《海边的旧车站》中的海边列车与站台" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《海边的旧车站》</h3>
+            <p>一对多年未见的父女，沿着海岸线走完最后一段旅程。天哥影视评价它「把争吵拍成了拥抱」，是近年少见的克制型亲情片。</p>
+            <div class="card-meta"><span>剧情</span><span class="sep"></span><span>112 分钟</span><span class="sep"></span><span>天哥评分 8.4</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="like-num">154</span></button>
+            <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span>收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="悬疑" data-keywords="第七通电话 悬疑 反转 都市 心理">
+          <div class="card-media">
+            <span class="badge">年度反转</span>
+            <img src="https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?auto=format&fit=crop&w=800&q=70" alt="天哥影视解析悬疑电影《第七通电话》的都市夜景与电话亭画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《第七通电话》</h3>
+            <p>一桩看似普通的失踪案，七通电话串起全部真相。天哥影视给出不剧透版与完整版两条解说路线，建议先看前者，再回来对答案。</p>
+            <div class="card-meta"><span>悬疑</span><span class="sep"></span><span>119 分钟</span><span class="sep"></span><span>天哥评分 8.7</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="like-num">276</span></button>
+            <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span>收藏</span></button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="strip reveal">
+        <div><h3>先看结构</h3><p>天哥影视的解说习惯先讲叙事骨架，再用细节填充，避免看完只记住情节。</p></div>
+        <div><h3>拒绝剧透式推荐</h3><p>每期分「放心看」与「完整解析」两段，关键反转默认放在后半段。</p></div>
+        <div><h3>真实评分</h3><p>分数来自长期观影记录与影迷回访，不做短期热度的跟随者。</p></div>
+        <div><h3>片单可执行</h3><p>推荐附时长、类型与适合的观看场景，让选择更省心。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="columns" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">解说专栏</span>
+        <h2>天哥影视的四条常设解读线</h2>
+        <p>不同作品适合不同的讲法。天哥影视把内容整理成四条常设专栏，方便影迷按兴趣长期跟随，也让每一期解说都有稳定的表达尺度。</p>
+      </div>
+
+      <div class="topic-list">
+        <article class="topic reveal">
+          <div class="topic-head"><h3>叙事拆解室</h3><span class="tag">结构 · 剧本</span></div>
+          <p>聚焦故事如何被讲述：三幕结构、时间线设计、伏笔回收与结尾处理。适合想提升编剧与影评写作能力的观众，每期配一张结构图，把复杂剧情压缩成一眼能懂的关系链。</p>
+        </article>
+        <article class="topic reveal">
+          <div class="topic-head"><h3>角色显微镜</h3><span class="tag">人物 · 表演</span></div>
+          <p>从一句台词、一个停顿看角色的内心转折。天哥影视会对比同一演员在不同作品中的处理方式，也讨论配角如何撑起整部片子的重量，让「演技」不再是玄学描述。</p>
+        </article>
+        <article class="topic reveal">
+          <div class="topic-head"><h3>类型片地图</h3><span class="tag">悬疑 · 类型</span></div>
+          <p>把悬疑、犯罪、公路、家庭等类型片放在同一张地图上对照。天哥影视会指出哪些套路被反复使用、哪些作品做到了突破，并提供同类型进阶片单。</p>
+        </article>
+        <article class="topic reveal">
+          <div class="topic-head"><h3>冷门佳片救援</h3><span class="tag">纪录片 · 经典</span></div>
+          <p>专门打捞被低估的作品：上映时被忽略的文艺片、评分不高却有独特视角的纪录片。天哥影视坚持一个原则——先讲清楚它好在哪，再讨论它为什么没被看见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <span class="eyebrow">关于天哥</span>
+        <h2 style="color:var(--brand);font-size:clamp(1.5rem,3.2vw,2rem)">一个把观影笔记写成解说的人</h2>
+        <p>天哥影视起步于一份个人观影笔记。最初只是把看完电影后的想法记在本子上，后来整理成图文，再后来变成可以边听边看的解说视频。十二年过去，笔记变成了栏目，但判断标准没有变：不为了流量夸大，也不为了差异而刻意唱反调。</p>
+        <p>在天哥影视的内容里，你可以看到对一部片子真诚的喜欢，也能看到坦率的批评。我们相信观众不需要被说服，只需要被提供足够的信息，然后自己决定要不要看。</p>
+        <blockquote class="about-quote">「好的解说不是替观众看完，而是让观众更想自己去看。」</blockquote>
+        <ul class="values">
+          <li><span class="num" aria-hidden="true">1</span><span>观点独立：评分与推荐基于完整观影，不受档期与宣传影响。</span></li>
+          <li><span class="num" aria-hidden="true">2</span><span>信息准确：剧情梳理反复核对，争议点会注明出处与不同理解。</span></li>
+          <li><span class="num" aria-hidden="true">3</span><span>尊重观众：默认不剧透关键反转，重要信息提前标注。</span></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="天哥影视的工作台：观影笔记、场记板与放映设备" loading="lazy" width="900" height="640">
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">观影手记</span>
+        <h2>近期值得留意的三条影视动态</h2>
+        <p>天哥影视不定期整理行业与片单动态。以下内容为本周观影手记摘录，侧重可看性与信息价值，帮助影迷安排接下来的观影计划。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="card-media">
+            <span class="badge">行业观察</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="天哥影视观察影院排片与观众观影习惯的变化" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>中小成本剧情片重回排片表</h3>
+            <p>近期多家影院增加了中小成本剧情片的场次，天哥影视认为这是一个积极信号：观众对「讲好一个普通人的故事」依然有耐心，而这类作品往往需要更长的口碑发酵周期。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media">
+            <span class="badge">片单提醒</span>
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="天哥影视整理冬季居家观影片单的电视与沙发场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>冬季居家观影清单更新</h3>
+            <p>天哥影视按「适合一个人看」「适合和家人一起看」两组整理了冬季片单。前一组偏内向、节奏舒缓；后一组则优先考虑共同话题与观影舒适度，避免过长时长带来的疲劳。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问答</span>
+        <h2>影迷常问的几个问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天哥影视的评分是怎么来的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>每一部推荐作品都经过完整观影后再打分，参考维度包括剧本完成度、人物塑造、视听呈现与重看价值。分数会在影迷回访后做小幅修订，修订记录会保留在栏目说明中。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">解说会剧透关键情节吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>默认不剧透。每期内容分为「放心看」与「完整解析」两段，涉及反转与结局的部分会单独标注。如果你还没看片，建议先看前半段。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>精选片单每周更新，专栏内容按主题不定期发布。遇到重要档期或口碑作品集中上线，会加更专题，具体更新节奏可以在页面顶部查看本周速览。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以推荐片单或投稿吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>欢迎。你可以通过页面底部的「加入影迷圈」提交你希望被解读的作品，或分享自己的观影笔记。被采纳的推荐会注明来源，优秀来稿将用于专栏内容。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>加入天哥影视影迷圈</h2>
+        <p>每周收到一份片单与一篇解说笔记，包含可看性提示、适合的观看场景与一句话推荐。不频繁打扰，只在你需要选片时出现。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="joinBtn">立即加入</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">天</span><span>天哥影视</span></a>
+        <p>天哥影视，专注影视解说与佳片推荐。用清晰的解读帮你在海量片单中做出选择，把时间留给真正值得看的作品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#picks">本期精选</a></li>
+          <li><a href="#columns">解说专栏</a></li>
+          <li><a href="#about">关于天哥</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#columns">叙事拆解室</a></li>
+          <li><a href="#columns">角色显微镜</a></li>
+          <li><a href="#columns">类型片地图</a></li>
+          <li><a href="#columns">冷门佳片救援</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="#join">影迷圈订阅</a></li>
+          <li><a href="#join" id="footSubmit">作品推荐入口</a></li>
+          <li><a href="#faq">合作与转载</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天哥影视 · 影视解说与佳片推荐</span>
+      <span>本页内容为影视推荐与观影参考，评分与片单持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">加入天哥影视影迷圈</h3>
+    <p id="modalDesc">留下你希望被解读的片名或一句观影感受，我们会定期整理进片单与专栏。</p>
+    <textarea id="modalInput" placeholder="例如：想看看对《雾港档案》结局的另一种理解……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '×' : '☰';
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+      toggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* search + filter */
+  var input = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#pickGrid .card');
+  var hint = document.getElementById('searchHint');
+  var empty = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okQ = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+    if(shown === 0){
+      hint.textContent = '当前筛选没有结果。';
+    }else if(q || activeCat !== 'all'){
+      hint.textContent = '已筛选出 ' + shown + ' 部作品，点击「重置筛选」查看全部片单。';
+    }else{
+      hint.textContent = '共收录 ' + shown + ' 部精选作品，点击标签或输入关键词即可筛选。';
+    }
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    input.value = '';
+    activeCat = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-cat') === 'all'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* like */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? n + 1 : n - 1;
+      btn.querySelector('.ico').textContent = on ? '♥' : '♡';
+      showToast(on ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('.ico').textContent = on ? '★' : '☆';
+      btn.lastChild.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入你的收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalInput = document.getElementById('modalInput');
+
+  function openModal(title){
+    modalTitle.textContent = title;
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){ modalInput.focus(); }, 60);
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('joinBtn').addEventListener('click', function(){ openModal('加入天哥影视影迷圈'); });
+  document.getElementById('footSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal('作品推荐与投稿'); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+  document.getElementById('modalSend').addEventListener('click', function(){
+    var val = modalInput.value.trim();
+    if(!val){ showToast('请先写点什么再提交'); modalInput.focus(); return; }
+    modalInput.value = '';
+    closeModal();
+    showToast('已提交，感谢你的分享');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "天哥影视",
+      "url": "https://www.tiangeyingshi.example.com/",
+      "description": "天哥影视专注影视解说与佳片推荐，提供电影、电视剧、纪录片深度解析、观影指南与热门片单。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "天哥影视",
+      "description": "影视解说与佳片推荐品牌，以清晰的结构和独立的观点帮助影迷选择值得观看的影视作品。",
+      "slogan": "把每一部好片，讲到你想立刻去看"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "天哥影视的评分是怎么来的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每一部推荐作品都经过完整观影后再打分，参考剧本完成度、人物塑造、视听呈现与重看价值，并会在影迷回访后做小幅修订。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "解说会剧透关键情节吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "默认不剧透。每期内容分为放心看与完整解析两段，涉及反转与结局的部分会单独标注。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "片单多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "精选片单每周更新，专栏内容按主题不定期发布，重要档期会加更专题。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
